@@ -1,0 +1,19 @@
+import mill._
+import mill.scalalib._
+import mill.javalib.NativeImageModule
+
+object kbsearch extends ScalaModule with NativeImageModule {
+  def scalaVersion = "3.3.3"
+  def mvnDeps = Seq(
+    mvn"org.xerial:sqlite-jdbc:3.46.0.0"
+  )
+  def mainClass = Some("kbsearch.KbSearch")
+
+  def jvmVersion = "graalvm-community:23.0.1"
+  def nativeImageOptions = Seq(
+    "--no-fallback",
+    "-H:+ReportExceptionStackTraces",
+    "--initialize-at-build-time=org.sqlite.util.ProcessRunner",
+    "--initialize-at-build-time=org.sqlite.util.OSInfo"
+  )
+}

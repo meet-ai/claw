@@ -1,0 +1,19 @@
+# ZeroClaw 敏感与运行时（软链后 ~/.zeroclaw 即本目录）
+.secret_key
+daemon_state.json
+config.toml
+
+# Mill 构建产物
+out/
+
+# IDE / 编辑器
+.metals/
+.vscode/
+
+# workspace 本地运行时（记忆库、cron 状态等）
+workspace/memory/
+workspace/state/
+workspace/cron/jobs.db
+
+# 外部子仓库（如需以 submodule 加入再删此项）
+awesome-openclaw-usecases/

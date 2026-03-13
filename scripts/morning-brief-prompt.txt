@@ -1,0 +1,8 @@
+You are sending the daily morning brief. Generate a single message containing these sections (use clear headings):
+
+1. **News** — 2–3 overnight headlines or stories relevant to: AI, startups, tech (or adjust to my interests stored in your memory).
+2. **Today's tasks** — List tasks I should do today. If you have access to my task list (Todoist/Asana/memory), use it; otherwise list what you inferred from recent conversations.
+3. **Content ideas** — 1–2 concrete ideas I could work on today (e.g. script outline or thread topic), not just titles.
+4. **What I can do for you** — 2–3 specific tasks you (the AI) can complete autonomously today to help me; be concrete.
+
+Keep the whole brief under 800 words. Output in the same language I usually use (e.g. Chinese or English).
